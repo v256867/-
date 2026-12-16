@@ -1,2 +1,21 @@
-node_modules/
+# Secrets — never commit these
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+
+# Dependencies / build output
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
